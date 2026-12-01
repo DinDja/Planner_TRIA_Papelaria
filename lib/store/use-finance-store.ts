@@ -121,6 +121,7 @@ interface FinanceState {
   }) => void
   updateInstallment: (id: string, patch: Partial<Installment>) => void
   advanceInstallment: (id: string) => void
+  rewindInstallment: (id: string) => void
   deleteInstallment: (id: string) => void
 
   // Metas
@@ -271,6 +272,14 @@ export const useFinanceStore = create<FinanceState>()(
           installments: s.installments.map((inst) =>
             inst.id === id && inst.currentInstallment < inst.totalInstallments
               ? { ...inst, currentInstallment: inst.currentInstallment + 1 }
+              : inst,
+          ),
+        })),
+      rewindInstallment: (id) =>
+        set((s) => ({
+          installments: s.installments.map((inst) =>
+            inst.id === id && inst.currentInstallment > 1
+              ? { ...inst, currentInstallment: inst.currentInstallment - 1 }
               : inst,
           ),
         })),

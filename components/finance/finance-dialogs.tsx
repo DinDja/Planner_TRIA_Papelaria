@@ -274,7 +274,7 @@ export function AddTransactionDialog({
             <Textarea value={notes} onChange={(e) => setNotes(e.target.value)} placeholder="Detalhes (opcional)" />
           </div>
 
-          <div className="flex justify-end gap-2 pt-1">
+          <div className="flex flex-col gap-2 pt-1 min-[380px]:flex-row min-[380px]:justify-end">
             <Button variant="outline" onClick={onClose} className="rounded-xl">Cancelar</Button>
             <Button onClick={handleSave} className="rounded-xl shadow-md">{editId ? 'Salvar alterações' : 'Adicionar'}</Button>
           </div>
@@ -563,7 +563,7 @@ export function AddFixedBillDialog({ open, onClose, editId }: { open: boolean; o
             <Input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Ex: Aluguel, Internet..."
               onKeyDown={(e) => e.key === 'Enter' && handleSave()} autoFocus />
           </div>
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 min-[380px]:grid-cols-2">
             <div>
               <label className="text-sm font-medium mb-1.5 block">Valor</label>
               <AmountInput value={amount} onChange={setAmount} />
@@ -587,7 +587,7 @@ export function AddFixedBillDialog({ open, onClose, editId }: { open: boolean; o
               {PAYMENT_METHODS.map((method) => <option key={method} value={method}>{method}</option>)}
             </select>
           </div>
-          <div className="flex justify-end gap-2 pt-1">
+          <div className="flex flex-col gap-2 pt-1 min-[380px]:flex-row min-[380px]:justify-end">
             <Button variant="outline" onClick={onClose} className="rounded-xl">Cancelar</Button>
             <Button onClick={handleSave} className="rounded-xl shadow-md">{editId ? 'Salvar alterações' : 'Adicionar'}</Button>
           </div>
@@ -639,7 +639,7 @@ export function AddSubscriptionDialog({ open, onClose, editId }: { open: boolean
             <Input value={name} onChange={(e) => setName(e.target.value)} placeholder="Ex: Netflix..."
               onKeyDown={(e) => e.key === 'Enter' && handleSave()} autoFocus />
           </div>
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 min-[380px]:grid-cols-2">
             <div>
               <label className="text-sm font-medium mb-1.5 block">Valor</label>
               <AmountInput value={amount} onChange={setAmount} />
@@ -663,7 +663,7 @@ export function AddSubscriptionDialog({ open, onClose, editId }: { open: boolean
               {SUBSCRIPTION_CATEGORIES.map((c) => <option key={c} value={c}>{c}</option>)}
             </select>
           </div>
-          <div className="flex justify-end gap-2 pt-1">
+          <div className="flex flex-col gap-2 pt-1 min-[380px]:flex-row min-[380px]:justify-end">
             <Button variant="outline" onClick={onClose} className="rounded-xl">Cancelar</Button>
             <Button onClick={handleSave} className="rounded-xl shadow-md">{editId ? 'Salvar alterações' : 'Adicionar'}</Button>
           </div>
@@ -718,7 +718,7 @@ export function AddCardDialog({ open, onClose, editId }: { open: boolean; onClos
             <Input value={bank} onChange={(e) => setBank(e.target.value)} placeholder="Ex: Nubank, Itaú, Inter..."
               onKeyDown={(e) => e.key === 'Enter' && handleSave()} autoFocus />
           </div>
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 min-[380px]:grid-cols-2">
             <div>
               <label className="text-sm font-medium mb-1.5 block">Bandeira</label>
               <select
@@ -741,7 +741,7 @@ export function AddCardDialog({ open, onClose, editId }: { open: boolean; onClos
               />
             </div>
           </div>
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 min-[380px]:grid-cols-2">
             <div>
               <label className="text-sm font-medium mb-1.5 block">Fechamento (dia)</label>
               <Input type="number" min={1} max={31} value={closingDay}
@@ -766,7 +766,7 @@ export function AddCardDialog({ open, onClose, editId }: { open: boolean; onClos
               ))}
             </div>
           </div>
-          <div className="flex justify-end gap-2 pt-1">
+          <div className="flex flex-col gap-2 pt-1 min-[380px]:flex-row min-[380px]:justify-end">
             <Button variant="outline" onClick={onClose} className="rounded-xl">Cancelar</Button>
             <Button onClick={handleSave} className="rounded-xl shadow-md">{editId ? 'Salvar alterações' : 'Adicionar'}</Button>
           </div>
@@ -829,7 +829,7 @@ export function AddInstallmentDialog({ open, onClose, editId }: { open: boolean;
             <Input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Ex: iPhone, Curso..."
               onKeyDown={(e) => e.key === 'Enter' && handleSave()} autoFocus />
           </div>
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 min-[380px]:grid-cols-2">
             <div>
               <label className="text-sm font-medium mb-1.5 block">Valor total</label>
               <AmountInput value={totalAmount} onChange={setTotalAmount} />
@@ -871,7 +871,7 @@ export function AddInstallmentDialog({ open, onClose, editId }: { open: boolean;
               ))}
             </select>
           </div>
-          <div className="flex justify-end gap-2 pt-1">
+          <div className="flex flex-col gap-2 pt-1 min-[380px]:flex-row min-[380px]:justify-end">
             <Button variant="outline" onClick={onClose} className="rounded-xl">Cancelar</Button>
             <Button onClick={handleSave} className="rounded-xl shadow-md">{editId ? 'Salvar alterações' : 'Adicionar'}</Button>
           </div>
@@ -925,7 +925,7 @@ export function GoalDialog({ open, onClose, editId }: { open: boolean; onClose: 
             <Input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Ex: Reserva de emergência..."
               onKeyDown={(e) => e.key === 'Enter' && handleSave()} autoFocus />
           </div>
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 min-[380px]:grid-cols-2">
             <div>
               <label className="text-sm font-medium mb-1.5 block">Meta</label>
               <AmountInput value={targetAmount} onChange={setTargetAmount} />
@@ -952,7 +952,7 @@ export function GoalDialog({ open, onClose, editId }: { open: boolean; onClose: 
               ))}
             </div>
           </div>
-          <div className="flex justify-end gap-2 pt-1">
+          <div className="flex flex-col gap-2 pt-1 min-[380px]:flex-row min-[380px]:justify-end">
             <Button variant="outline" onClick={onClose} className="rounded-xl">Cancelar</Button>
             <Button onClick={handleSave} className="rounded-xl shadow-md">{editId ? 'Salvar' : 'Criar meta'}</Button>
           </div>
@@ -1006,7 +1006,7 @@ export function SavingsBoxDialog({ open, onClose, editId }: { open: boolean; onC
             <Input value={name} onChange={(e) => setName(e.target.value)} placeholder="Ex: Viagem, Natal..."
               onKeyDown={(e) => e.key === 'Enter' && handleSave()} autoFocus />
           </div>
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 min-[380px]:grid-cols-2">
             <div>
               <label className="text-sm font-medium mb-1.5 block">Meta</label>
               <AmountInput value={targetAmount} onChange={setTargetAmount} />
@@ -1033,7 +1033,7 @@ export function SavingsBoxDialog({ open, onClose, editId }: { open: boolean; onC
               ))}
             </div>
           </div>
-          <div className="flex justify-end gap-2 pt-1">
+          <div className="flex flex-col gap-2 pt-1 min-[380px]:flex-row min-[380px]:justify-end">
             <Button variant="outline" onClick={onClose} className="rounded-xl">Cancelar</Button>
             <Button onClick={handleSave} className="rounded-xl shadow-md">{editId ? 'Salvar' : 'Criar caixinha'}</Button>
           </div>

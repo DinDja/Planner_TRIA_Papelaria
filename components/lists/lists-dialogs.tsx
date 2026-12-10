@@ -222,7 +222,7 @@ export function AddItemDialog({
 
   const existingItem = list?.items.find((item) => item.id === itemId)
 
-  useEffect(() => {
+  useEffect(() => {  
     if (!open) return
     if (existingItem) {
       setName(existingItem.name)
